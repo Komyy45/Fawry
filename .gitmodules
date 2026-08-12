@@ -4,3 +4,6 @@
 [submodule "collections-task"]
 	path = collections-task
 	url = https://github.com/Komyy45/Fawry-collections-task.git
+[submodule "java8-task"]
+	path = java8-task
+	url = https://github.com/Komyy45/java8-task
