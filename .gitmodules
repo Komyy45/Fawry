@@ -1,0 +1,6 @@
+[submodule "git-task"]
+	path = git-task
+	url = https://github.com/Komyy45/Fawry-git-task.git
+[submodule "collections-task"]
+	path = collections-task
+	url = https://github.com/Komyy45/Fawry-collections-task.git
