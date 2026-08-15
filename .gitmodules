@@ -7,3 +7,6 @@
 [submodule "java8-task"]
 	path = java8-task
 	url = https://github.com/Komyy45/java8-task
+[submodule "unit-testing-task"]
+	path = unit-testing-task
+	url = https://github.com/Komyy45/stopwatch-tdd
